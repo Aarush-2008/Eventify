@@ -1,0 +1,134 @@
+:root {
+--bs-primary: #6546D7;
+--bs-primary-rgb: 101, 70, 215;
+--bs-secondary: #FF8A45;
+--bs-secondary-rgb: 255, 138, 69;
+--bs-light: #F6F4FC;
+--bs-dark: #211D35;
+}
+
+body {
+font-family: 'Inter', sans-serif;
+color: #211D35;
+background-color: #ffffff;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary {
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+background-color: var(--bs-primary);
+border-color: var(--bs-primary);
+color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+background-color: #5437bc;
+border-color: #5437bc;
+color: #ffffff;
+transform: translateY(-2px);
+box-shadow: 0 4px 10px rgba(101, 70, 215, 0.25);
+}
+
+.btn-secondary {
+background-color: var(--bs-secondary);
+border-color: var(--bs-secondary);
+color: #ffffff;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+background-color: #e67432;
+border-color: #e67432;
+color: #ffffff;
+transform: translateY(-2px);
+box-shadow: 0 4px 10px rgba(255, 138, 69, 0.25);
+}
+
+.btn-outline-primary {
+color: var(--bs-primary);
+border-color: var(--bs-primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+background-color: var(--bs-primary);
+border-color: var(--bs-primary);
+color: #ffffff;
+transform: translateY(-2px);
+box-shadow: 0 4px 10px rgba(101, 70, 215, 0.2);
+}
+
+.hero-area {
+background-color: var(--bs-light);
+}
+
+.hero-banner-img {
+width: 100%;
+max-height: 360px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+.category-box {
+background-color: #ffffff;
+border: 1px solid #e2dcf5;
+border-radius: 8px;
+padding: 18px;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-box:hover {
+transform: translateY(-4px);
+box-shadow: 0 6px 14px rgba(33, 29, 53, 0.08);
+}
+
+.event-card-img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+
+.date-badge-box {
+background-color: var(--bs-light);
+border: 1px solid #d5ccf0;
+border-radius: 6px;
+padding: 4px 8px;
+text-align: center;
+min-width: 54px;
+}
+
+.featured-event-img {
+width: 100%;
+max-height: 340px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+.organizer-box {
+background-color: var(--bs-primary);
+color: #ffffff;
+border-radius: 10px;
+}
+
+.newsletter-area {
+background-color: var(--bs-light);
+}
+
+.footer-area {
+background-color: var(--bs-dark);
+color: #dcd8ec;
+}
+
+.footer-area a {
+color: #dcd8ec;
+text-decoration: none;
+}
+
+.footer-area a:hover {
+color: var(--bs-secondary);
+}
